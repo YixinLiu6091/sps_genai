@@ -34,6 +34,8 @@ COPY ./app /code/app
 COPY main.py /code/
 COPY ./CNN /code/CNN
 COPY ./GAN /code/GAN
+COPY ./EBM /code/EBM
+COPY ./Diffusion /code/Diffusion
 
 # Command to run the application
 CMD ["uv", "run", "fastapi", "run", "main.py", "--port", "80"]

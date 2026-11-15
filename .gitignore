@@ -9,3 +9,12 @@ GAN/data/
 GAN/outputs/
 GAN/__pycache__/
 .DS_Store
+EBM/data/
+EBM/outputs/
+EBM/__pycache__/
+
+Diffusion/data/
+Diffusion/outputs/
+Diffusion/__pycache__/
+
+.DS_Store
