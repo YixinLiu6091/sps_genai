@@ -1,0 +1,22 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+**/.DS_Store
+.env
+CNN/data/
+GAN/data/
+GAN/outputs/
+EBM/data/
+EBM/outputs/
+Diffusion/data/
+Diffusion/outputs/
+LLM/data/
+
+# Ship only the original Module 9 model and the selected Assignment 5 RL model.
+LLM/checkpoints/*
+!LLM/checkpoints/gpt2_sft/
+!LLM/checkpoints/gpt2_sft/**
+!LLM/checkpoints/gpt2_rl_v3/
+!LLM/checkpoints/gpt2_rl_v3/**
+LLM/evaluation/

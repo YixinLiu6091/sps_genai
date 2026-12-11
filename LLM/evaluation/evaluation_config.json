@@ -1,0 +1,17 @@
+{
+  "test_file": "/Users/melody0430/sps_genai/LLM/data/format_qa_balanced/test.jsonl",
+  "test_questions": 64,
+  "samples_per_question": 1,
+  "max_new_tokens": 96,
+  "seed": 101,
+  "device": "cpu",
+  "models": [
+    "gpt2_sft",
+    "gpt2_rl",
+    "gpt2_rl_v2",
+    "gpt2_format_sft",
+    "gpt2_rl_v3"
+  ],
+  "prompt": "Same instruction without fixed demonstration",
+  "reward": "v3, same reference-based criteria for all checkpoints"
+}

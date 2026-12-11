@@ -1,0 +1,21 @@
+{
+  "base_model": "openai-community/gpt2",
+  "train_examples": 512,
+  "test_examples": 64,
+  "seed": 42,
+  "max_length": 192,
+  "learning_rate": 5e-05,
+  "train_loss_by_epoch": [
+    2.4311412084048336
+  ],
+  "before": {
+    "loss": 2.484190140576414,
+    "perplexity": 11.991404969038106,
+    "answer_tokens": 8603
+  },
+  "after": {
+    "loss": 2.0715666642843615,
+    "perplexity": 7.937248385758414,
+    "answer_tokens": 8603
+  }
+}

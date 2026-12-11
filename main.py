@@ -7,12 +7,14 @@ from CNN.api import router as cnn_router
 from GAN.api import router as gan_router
 from EBM.api import router as ebm_router
 from Diffusion.api import router as diffusion_router
+from LLM.api import router as llm_router
 
 app = FastAPI()
 app.include_router(cnn_router)
 app.include_router(gan_router)
 app.include_router(ebm_router)
 app.include_router(diffusion_router)
+app.include_router(llm_router)
 
 
 

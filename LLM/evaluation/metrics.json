@@ -1,0 +1,157 @@
+{
+  "gpt2_sft": {
+    "metrics": {
+      "greedy": {
+        "mean_reward": -3.920283171875,
+        "mean_relevance": 0.22626530096150838,
+        "format_accuracy": 0.0,
+        "prefix_accuracy": 0.0,
+        "quality_format_accuracy": 0.0,
+        "zero_reference_overlap": 0.21875,
+        "distinct_response_rate": 0.953125,
+        "mean_repeated_ngram_rate": 0.4188052228394971,
+        "instruction_copy_rate": 0.109375,
+        "repeated_prefix_rate": 0.09375,
+        "count": 64
+      },
+      "sampled": {
+        "mean_reward": -2.73632184375,
+        "mean_relevance": 0.11098546014596435,
+        "format_accuracy": 0.0,
+        "prefix_accuracy": 0.0625,
+        "quality_format_accuracy": 0.0,
+        "zero_reference_overlap": 0.3125,
+        "distinct_response_rate": 1.0,
+        "mean_repeated_ngram_rate": 0.014420009853610635,
+        "instruction_copy_rate": 0.109375,
+        "repeated_prefix_rate": 0.015625,
+        "count": 64
+      }
+    },
+    "comparison_score": 0.08372300228028678
+  },
+  "gpt2_rl": {
+    "metrics": {
+      "greedy": {
+        "mean_reward": -4.385,
+        "mean_relevance": 0.010729166666666666,
+        "format_accuracy": 0.03125,
+        "prefix_accuracy": 0.0625,
+        "quality_format_accuracy": 0.0,
+        "zero_reference_overlap": 0.96875,
+        "distinct_response_rate": 0.0625,
+        "mean_repeated_ngram_rate": 0.03177257525083612,
+        "instruction_copy_rate": 0.015625,
+        "repeated_prefix_rate": 0.046875,
+        "count": 64
+      },
+      "sampled": {
+        "mean_reward": -4.431689984375,
+        "mean_relevance": 0.06896172664141413,
+        "format_accuracy": 0.46875,
+        "prefix_accuracy": 0.65625,
+        "quality_format_accuracy": 0.0,
+        "zero_reference_overlap": 0.796875,
+        "distinct_response_rate": 0.765625,
+        "mean_repeated_ngram_rate": 0.06181162587412588,
+        "instruction_copy_rate": 0.09375,
+        "repeated_prefix_rate": 0.296875,
+        "count": 64
+      }
+    },
+    "comparison_score": 0.07117370880629033
+  },
+  "gpt2_rl_v2": {
+    "metrics": {
+      "greedy": {
+        "mean_reward": -5.631213828125,
+        "mean_relevance": 0.26537972694579454,
+        "format_accuracy": 0.03125,
+        "prefix_accuracy": 0.75,
+        "quality_format_accuracy": 0.0,
+        "zero_reference_overlap": 0.328125,
+        "distinct_response_rate": 0.75,
+        "mean_repeated_ngram_rate": 0.6747113754454517,
+        "instruction_copy_rate": 0.0625,
+        "repeated_prefix_rate": 0.375,
+        "count": 64
+      },
+      "sampled": {
+        "mean_reward": -2.2430988125,
+        "mean_relevance": 0.17368505177213325,
+        "format_accuracy": 0.0625,
+        "prefix_accuracy": 0.78125,
+        "quality_format_accuracy": 0.015625,
+        "zero_reference_overlap": 0.203125,
+        "distinct_response_rate": 1.0,
+        "mean_repeated_ngram_rate": 0.04772355015977714,
+        "instruction_copy_rate": 0.078125,
+        "repeated_prefix_rate": 0.21875,
+        "count": 64
+      }
+    },
+    "comparison_score": 0.07215293457558875
+  },
+  "gpt2_format_sft": {
+    "metrics": {
+      "greedy": {
+        "mean_reward": 1.639972859375,
+        "mean_relevance": 0.3665545881770289,
+        "format_accuracy": 0.9375,
+        "prefix_accuracy": 1.0,
+        "quality_format_accuracy": 0.25,
+        "zero_reference_overlap": 0.09375,
+        "distinct_response_rate": 1.0,
+        "mean_repeated_ngram_rate": 0.07010900527864579,
+        "instruction_copy_rate": 0.0,
+        "repeated_prefix_rate": 0.0,
+        "count": 64
+      },
+      "sampled": {
+        "mean_reward": 0.465005140625,
+        "mean_relevance": 0.22594550369974298,
+        "format_accuracy": 0.796875,
+        "prefix_accuracy": 1.0,
+        "quality_format_accuracy": 0.203125,
+        "zero_reference_overlap": 0.203125,
+        "distinct_response_rate": 1.0,
+        "mean_repeated_ngram_rate": 0.007238959209067905,
+        "instruction_copy_rate": 0.0,
+        "repeated_prefix_rate": 0.0,
+        "count": 64
+      }
+    },
+    "comparison_score": 0.4471930428496007
+  },
+  "gpt2_rl_v3": {
+    "metrics": {
+      "greedy": {
+        "mean_reward": 1.19656503125,
+        "mean_relevance": 0.4156984228992864,
+        "format_accuracy": 0.9375,
+        "prefix_accuracy": 1.0,
+        "quality_format_accuracy": 0.1875,
+        "zero_reference_overlap": 0.09375,
+        "distinct_response_rate": 1.0,
+        "mean_repeated_ngram_rate": 0.08090959827457835,
+        "instruction_copy_rate": 0.0,
+        "repeated_prefix_rate": 0.0,
+        "count": 64
+      },
+      "sampled": {
+        "mean_reward": 1.14075590625,
+        "mean_relevance": 0.28610308714533866,
+        "format_accuracy": 0.859375,
+        "prefix_accuracy": 1.0,
+        "quality_format_accuracy": 0.265625,
+        "zero_reference_overlap": 0.09375,
+        "distinct_response_rate": 1.0,
+        "mean_repeated_ngram_rate": 0.0045400739652138936,
+        "instruction_copy_rate": 0.0,
+        "repeated_prefix_rate": 0.0,
+        "count": 64
+      }
+    },
+    "comparison_score": 0.4558427894369166
+  }
+}

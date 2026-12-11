@@ -1,0 +1,86 @@
+{
+  "base_url": "http://127.0.0.1:8001",
+  "tested_at": "2026-12-11T07:28:09.939254+00:00",
+  "passed": 6,
+  "total": 6,
+  "results": [
+    {
+      "model": "CNN",
+      "endpoint": "POST /cnn/predict",
+      "passed": true,
+      "status_code": 200,
+      "response": {
+        "predicted_class": "airplane",
+        "class_id": 0,
+        "confidence": 0.4616
+      },
+      "seconds": 0.101
+    },
+    {
+      "model": "GAN",
+      "endpoint": "GET /gan/generate",
+      "passed": true,
+      "status_code": 200,
+      "image_format": "PNG",
+      "image_size": [
+        28,
+        28
+      ],
+      "bytes": 371,
+      "seconds": 0.035
+    },
+    {
+      "model": "EBM",
+      "endpoint": "GET /ebm/generate",
+      "passed": true,
+      "status_code": 200,
+      "image_format": "PNG",
+      "image_size": [
+        32,
+        32
+      ],
+      "bytes": 2615,
+      "seconds": 0.133
+    },
+    {
+      "model": "Diffusion",
+      "endpoint": "GET /diffusion/generate",
+      "passed": true,
+      "status_code": 200,
+      "image_format": "PNG",
+      "image_size": [
+        32,
+        32
+      ],
+      "bytes": 2377,
+      "seconds": 1.702
+    },
+    {
+      "model": "GPT-2 SFT",
+      "endpoint": "POST /generate_with_llm",
+      "passed": true,
+      "status_code": 200,
+      "response": {
+        "generated_text": "Machine learning is a new field of research that involves analyzing data and algorithms to understand the human condition. Machine learning algorithms are often used to solve complex problems, such as human-to-human communication,"
+      },
+      "seconds": 1.984
+    },
+    {
+      "model": "GPT-2 RL V3",
+      "endpoint": "POST /generate_with_rl",
+      "passed": true,
+      "status_code": 200,
+      "response": {
+        "generated_text": "Answer: Yes, all mammals are vertebrates.",
+        "model": "gpt2_rl_v3",
+        "mode": "greedy",
+        "format_ok": true,
+        "word_count": 5,
+        "repeated_prefix": false,
+        "repeated_ngram_rate": 0.0,
+        "instruction_copy": false
+      },
+      "seconds": 0.811
+    }
+  ]
+}
